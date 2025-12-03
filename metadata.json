@@ -1,0 +1,5 @@
+{
+  "name": "NeuroFeed",
+  "description": "An AI-powered news website that automatically finds and summarizes trending news related to AI, Tech, Funding, and Startups. It provides both in-depth articles and quick visual postcards.",
+  "requestFramePermissions": []
+}
